@@ -93,3 +93,34 @@ Have no fear! You can edit pages this way, but changes don't show up unless you 
 
 Please note that if you make changes to one page or another content type but don't publish it but then publish something else those changes will also show up!
 
+## Adding the new page
+
+Creating a new page is very similar to editing! On the Pages dashboard click the Add New Pages
+
+![](https://github.com/thedavidhackett/mohojusticestrapi/blob/main/images/creating-a-new-page.png)
+
+You'll see a new empty page ready to be created:
+
+![](https://github.com/thedavidhackett/mohojusticestrapi/blob/main/images/empty-page.png)
+
+Give it a name and a route. Make sure the route starts with a / and doesn't have spaces or non-numeric characters. Generally routes are all lowercase and use dashes between words.
+
+**Okay Route Names**
+/new
+/new-page
+/another-new-page
+/newpage
+
+**Not Good Route Names**
+/new page
+/@new
+/&*)*&
+/NewPage (this will technically work but its not covention)
+
+Keep in mind that while you'll be able to access this new page at the given route it'll be hard for users to get to it unless you add it to the nav or have a link to it somewhere else.
+
+You can then add components, save and publish (see above for how to do that). 
+
+
+
+
