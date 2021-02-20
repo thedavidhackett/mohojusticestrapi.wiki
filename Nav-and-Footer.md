@@ -39,6 +39,7 @@ The footer has three sections as you can see: Contact, Connect, and Support. Con
 
 The first section selects the icon. That code looks a little strange, but this set up is actually a big advantage because for this section you can choose any Font Awesome Icon, as long as you know the code. If you go to [https://fontawesome.com/](https://fontawesome.com/) and search icons for example a phone you'll see an array of options, click on one and you'll see this. You can copy the code from the <i class="icon-code"></i> section:
 
+![](https://github.com/thedavidhackett/mohojusticestrapi/blob/main/images/font-awesome.png)
 
 The next text field is whatever text you want to appear next to the icon. The third field, url, is the actual url for the the link. Contact links for email and telephone are special. For an email you want to format the link url as mailto:whatever@email.com, for phone links you want the link formatted like tel:3145558080. Here's a [good reference for this](https://wordpress.com/support/links/email-links/). The delete icon next to these can be used to delete one, to rearrange click on the six dots and drag, click add new entry to create a new one.
 
