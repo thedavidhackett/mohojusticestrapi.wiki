@@ -61,4 +61,35 @@ Finally you can delete a component if you'd like by clicking the delete icon nex
 
 ## Saving and Publishing
 
-When you are working with a draft you can save it as often as you like without those changes showing up on the actual website. You need to save it before you publish it.
+When you are working with a draft you can save it as often as you like without those changes showing up on the actual website. You need to save it before you publish it. You can save it by clicking the save button at the top.
+
+![](https://github.com/thedavidhackett/mohojusticestrapi/blob/main/images/saving.png)
+
+If you go back to the Pages dashboard you'll see that there is now a "draft" version of that page:
+
+![](https://github.com/thedavidhackett/mohojusticestrapi/blob/main/images/draft-and-published.png)
+
+There are two "home" pages, one thats published and one that's a draft. The draft is the new version of that page that you created but the new version won't show up on the website yet. Now click on the edit icon for the draft version (not copy): 
+
+![](https://github.com/thedavidhackett/mohojusticestrapi/blob/main/images/edit-dont-copy.png)
+
+You can now click the publish button, once you click this the new version will go live and take the place of the old version.
+
+![](https://github.com/thedavidhackett/mohojusticestrapi/blob/main/images/publish.png)
+
+A couple things to note, the changes will take a minute (or so) to show up on the website. If you aren currently viewing the website it's possible that your browsers cache will prevent you from seeing the changes. The fix for this is to open the inspector tools on your browser make sure the cache is disabled and reload the page. Here's some instructions for that for Google Chrome (https://www.technipages.com/google-chrome-how-to-completely-disable-cache), other browsers will differ slightly.
+
+## Deleting Pages and Older Versions
+
+Once you've created a new version of the home page you'll see two pages named "home" on your pages dashboard. You can delete the old version, or if you want you can keep it. It probably doesn't make sense to have more than one older version of a page (it'll just take up needless space in your database and it'll be a little confusing with trying to edit), but you can decide that for yourselves. If you want to delete an older version or if you just want to delete a page period click the delete icon next to it. Note that this cannot be undone!
+
+![](https://github.com/thedavidhackett/mohojusticestrapi/blob/main/images/delete-old-page.png)
+
+## What if I accidentally clicked edit instead of creating a new draft
+
+Have no fear! You can edit pages this way, but changes don't show up unless you publish something. So if you want to have those changes show up you'll need to click unpublish and publish again.
+
+![](https://github.com/thedavidhackett/mohojusticestrapi/blob/main/images/unpublish-page.png)
+
+Please note that if you make changes to one page or another content type but don't publish it but then publish something else those changes will also show up!
+
