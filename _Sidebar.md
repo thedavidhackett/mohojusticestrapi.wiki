@@ -1,1 +1,0 @@
-[Getting Started](https://github.com/thedavidhackett/mohojusticestrapi/wiki/Getting_Started)
