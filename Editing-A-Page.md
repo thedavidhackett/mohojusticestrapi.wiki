@@ -18,12 +18,47 @@ Clicking copy will open up a new draft of that page. Once on it you can see ther
 
 ![](https://github.com/thedavidhackett/mohojusticestrapi/blob/main/images/route-and-name.png)
 
-## Components
+## Components and Component Fields
 
-The rest of the page is made up of "components" think of these like page sections, the building blocks of your site. You can make edits to these, move them around, add new ones, delete them, etc etc. To learn more about each individual component check out the reference page.
+The rest of the page is made up of "components" think of these like page sections, the building blocks of your site. You can make edits to these, move them around, add new ones, delete them, etc etc. They are reusable so you can use them again and again on a page. To learn more about each individual component check out the reference page.
 
-## Some Common Fields
-
-Each component has fields that allow you to edit and change them. For example this component has two Short Text Fields (the fields labeled HeaderLine1 and HeaderLine2) a Rich Text Editor Field (the field labeled content). 
+Let take a look at a component. The one below is called IntroWithCta. Each component has fields that allow you to edit and change them. For example this component has two Short Text Fields (the fields labeled HeaderLine1 and HeaderLine2) a Rich Text Editor Field (the field labeled content). 
 
 ![](https://github.com/thedavidhackett/mohojusticestrapi/blob/main/images/text-fields-and-content-fields.png)
+
+Text fields are easy you, you change the text in the field, it'll change what shows up on the page. Rich Text Editors are similar but more powerful, they make use of a language called markdown to give you more options when editing. In a rich text editor you can create links, add headings, images, make thing bold, or italic. This is not possible in regular text fields, but that's normally because its something that has its style or purpose already set.
+
+Note that sometimes text fields are used for things that don't show up on the page. For example the route field for the page is a text field.
+
+Another common field is a media field, mostly used for pictures, but can also be used for files. In order to change the media you are using you can click on the edit icon on the image:
+
+![](https://github.com/thedavidhackett/mohojusticestrapi/blob/main/images/editing-an-image.png)
+
+That will give you the option of selecting a replacement image from your library of assets or adding a new image. You can add assets like images and files without using them immediately via the media library.
+
+Some components have "entries", the name each entry may not always make sense, but you can click on each ones caret to see more. These entries are smaller components that can be added, deleted, edited, and rearranged (by clicking on the little six dots at the end and dragging them).
+
+![](https://github.com/thedavidhackett/mohojusticestrapi/blob/main/images/components-with-entries.png)
+
+
+## Adding, Deleting and Rearranging Components
+
+To add a new component scroll down to the bottom of the page and click the plus button:
+
+![](https://github.com/thedavidhackett/mohojusticestrapi/blob/main/images/where-the-add-component-button-is.png)
+
+This will reveal a menu of all the components you can use, click on a type to add it:
+
+![](https://github.com/thedavidhackett/mohojusticestrapi/blob/main/images/adding-components.png)
+
+You can also rearrange the order of components by clicking on the up and down arrows next to each one:
+
+![](https://github.com/thedavidhackett/mohojusticestrapi/blob/main/images/move-a-component.png)
+
+Finally you can delete a component if you'd like by clicking the delete icon next to the component:
+
+![](https://github.com/thedavidhackett/mohojusticestrapi/blob/main/images/delete-component.png)
+
+## Saving and Publishing
+
+When you are working with a draft you can save it as often as you like without those changes showing up on the actual website. You need to save it before you publish it.
