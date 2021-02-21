@@ -27,4 +27,7 @@ For unordered lists you can either use * or - before the list items. They must b
 - Item 2
 - Item 3
 ```
-
+will give you:
+- Item 1
+- Item 2
+- Item 3
