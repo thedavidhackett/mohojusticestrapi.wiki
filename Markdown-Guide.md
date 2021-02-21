@@ -17,3 +17,14 @@ For italics put one * around the text, `*italic text*` will give you *italic tex
 For bold put two * around the text, `**bold text**` will give you **bold text**.
 
 For bold and italic put three * around the text `***bold italic text***` will give you ***bold italic text***.
+
+## Lists
+
+For unordered lists you can either use * or - before the list items. They must be on new lines with no spaces between the lines. For example:
+
+`
+- Item 1
+- Item 2
+- Item 3
+`
+
