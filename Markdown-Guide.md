@@ -22,9 +22,9 @@ For bold and italic put three * around the text `***bold italic text***` will gi
 
 For unordered lists you can either use * or - before the list items. They must be on new lines with no spaces between the lines. For example:
 
-`
+```
 - Item 1
 - Item 2
 - Item 3
-`
+```
 
