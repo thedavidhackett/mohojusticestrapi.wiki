@@ -12,4 +12,6 @@ You can add headings by using a `#` before the text. One `#` is a h1, the larges
 
 ## Italic and bold
 
-For italics put one * around the text `*italic text*` will give you *italic text*.
+For italics put one * around the text, `*italic text*` will give you *italic text*.
+
+For bold put two ** around the text, `**bold text**` will give you **bold text**.
