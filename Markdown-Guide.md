@@ -6,10 +6,7 @@ The rich text editor in Strapi allows you to use Markdown. This allows you to do
 
 You can add headings by using a `#` before the text. One `#` is a h1, the largest heading type, the more hashes the small the heading:
 
-`# Large Heading`
-`## Medium Heading`
-`### Smaller Heading`
+- `# Large Heading`
+- `## Medium Heading`
+- `### Smaller Heading`
 
-# Large Heading
-## Medium Heading
-### Smaller Heading
