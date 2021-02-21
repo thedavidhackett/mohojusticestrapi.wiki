@@ -18,6 +18,16 @@ For bold put two * around the text, `**bold text**` will give you **bold text**.
 
 For bold and italic put three * around the text `***bold italic text***` will give you ***bold italic text***.
 
+## Links
+
+Links are written like this `[Link Text](url)`.
+
+For example `[Learn More About Markdown](https://www.markdownguide.org/)` will give you [Learn More About Markdown](https://www.markdownguide.org/).
+
+## Images
+
+Images are similar to links except they have a ! before them. They are written like `![alt text](image url)`. The alt text shows up if the image isn't available or for screen readers. 
+
 ## Lists
 
 For unordered lists you can either use * or - before the list items. They must be on new lines with no spaces between the lines. For example:
