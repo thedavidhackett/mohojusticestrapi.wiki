@@ -8,7 +8,7 @@ A parallax is an image that goes the entire length of the webpage. It also has t
 
 ![](https://github.com/thedavidhackett/mohojusticestrapi/blob/main/images/parallax.png)
 
-This component has just one field, a media field. jpeg or jpg are the best format for this component. You generally want to keep your file size under 1 mb (but probably over 200kb) and more wide images are better for these. Its a good idea to use these between sections (and as page headers).
+This component has just one field, a media field. jpeg or jpg are the best format for this component. You generally want to keep your file size under 1 mb (but probably over 200kb) and more wide images are better for these. It's a good idea to use these between sections (and as page headers).
 
 ![](https://github.com/thedavidhackett/mohojusticestrapi/blob/main/images/parallax-form.png)
 
@@ -50,7 +50,7 @@ The embedUrl field controls the video. When embedding you don't want to take the
 
 ## Header and Lists
 
-Header and lists include a header and then several sections each with their own header and content area. You can use these where ever, they're good for displaying information thats related.
+Header and lists include a header and then several sections each with their own header and content area. You can use these whereever, they're good for displaying information thats related.
 
 ![](https://github.com/thedavidhackett/mohojusticestrapi/blob/main/images/header-and-lists.png)
 
@@ -58,7 +58,7 @@ This component has several fields. The Header field controls the main heading in
 
 ![](https://github.com/thedavidhackett/mohojusticestrapi/blob/main/images/header-and-lists-form.png)
 
-Each list has its own fields. It's own Header field that controls the subheading in block text and a content area that controls the list. This is actually a rich text editor so you can do more with these little sections than create lists by using markdown.
+Each list has its own fields. Its own Header field that controls the subheading in block text and a content area that controls the list. This is actually a rich text editor so you can do more with these little sections than create lists by using markdown.
 
 ![](https://github.com/thedavidhackett/mohojusticestrapi/blob/main/images/list-form.png)
 
