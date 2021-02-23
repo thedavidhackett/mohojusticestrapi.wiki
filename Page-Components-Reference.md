@@ -1,6 +1,6 @@
-# Section Components
+# Page Components
 
-Sections Components are used to create pages. Below is a reference for each component.
+Page (or Section) Components are used to create pages. Below is a reference for each component.
 
 ## Parallax
 
