@@ -98,7 +98,7 @@ The calendar is for displaying events. It takes a google calendar embed. The cal
 
 This has 4 fields. HeaderLine1 and HeaderLine2 control the title. The embed fields control the calendar. One is for the desktop version and one is for the mobile version. They are the same calendar but you can set the mobile version to default to the agenda view. Note that these only need to src url not the full embed code.
 
-Read more about embedding google calendars. 
+[Read more about embedding google calendars](https://support.google.com/calendar/answer/41207?hl=en). 
 
 ## Get Involved
 
